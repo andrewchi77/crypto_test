@@ -1,6 +1,6 @@
 #include "sha256.h"
 #include <stdio.h>
-
+#include <math.h>
 extern bool SHA256_DEBUG;
 
 void print_arr(uint8_t* rk, unsigned int len){
